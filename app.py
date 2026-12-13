@@ -48,8 +48,7 @@ def render_landing_css():
           background:#fff !important; color:var(--text);
           font-family:Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
         }
-        [data-testid="stHeader"] { background:rgba(255,255,255,.96); }
-        [data-testid="stToolbar"] { right:0; }
+        [data-testid="stHeader"], [data-testid="stToolbar"] { display:none; }
         [data-testid="stMainBlockContainer"] { max-width:none; padding:0; }
         [data-testid="stMain"] { min-height:100vh; }
         .ai-landing { width:100%; overflow:hidden; background:#fff; }
@@ -472,7 +471,7 @@ def render_auth_css():
         <style>
         [data-testid="stAppViewContainer"] { background:#F5F8FF; color:#0F172A; }
         [data-testid="stMainBlockContainer"] { max-width:1100px; padding:3rem 1.5rem; }
-        [data-testid="stHeader"] { background:transparent; }
+        [data-testid="stHeader"], [data-testid="stToolbar"] { display:none; }
         .auth-grid { display:grid; grid-template-columns:1fr 1fr; gap:4rem; align-items:center; }
         .auth-brand { display:flex; align-items:center; gap:10px; color:#0F172A; font-weight:800;
           font-size:17px; margin-bottom:44px; }
@@ -688,7 +687,7 @@ def render_dashboard_css():
           color:var(--text); font-family:Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
         }
         [data-testid="stMainBlockContainer"] { max-width:1120px; padding:1.2rem 1.5rem 4rem; }
-        [data-testid="stHeader"] { background:rgba(255,255,255,.92); }
+        [data-testid="stHeader"], [data-testid="stToolbar"] { display:none; }
         [data-testid="stSidebar"], [data-testid="stSidebarCollapsedControl"] { display:none; }
         .st-key-dashboard_topbar {
           margin:0 0 2.4rem; padding:12px 18px; border:1px solid var(--line);
